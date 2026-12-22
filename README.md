@@ -34,7 +34,7 @@ I'm **Amr Okasha**, a developer based in Egypt with 2+ years of frontend experie
 
 <table>
   <tr>
-    <td width="56%" valign="top"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=Amr546214&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;custom_title=GitHub%20Activity" alt="GitHub commits, pull requests, and stars" /></td>
+    <td width="56%" valign="top"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=Amr546214&amp;theme=tokyonight&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=false&amp;number_format=long&amp;custom_title=Public%20GitHub%20Activity" alt="Public GitHub activity and estimated rank" /></td>
     <td width="44%" valign="top"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Amr546214&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6" alt="Languages across GitHub repositories" /></td>
   </tr>
 </table>
